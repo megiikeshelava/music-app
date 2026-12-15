@@ -1,0 +1,197 @@
+body {
+  background-color: #1D2123;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main {
+  display: flex;
+  gap: 30px;
+}
+
+header.for-search {
+  display: flex;
+  align-items: center;
+}
+header.for-search form.search {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 29px;
+}
+header.for-search form.search input {
+  background-color: transparent;
+  border: 0;
+  width: 90%;
+}
+header.for-search form.search button.for-input-search {
+  background-color: transparent;
+  border: 0;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: start;
+  gap: 30px;
+  max-width: 52px;
+}
+aside nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1A1E1F;
+  gap: 30px;
+  border-radius: 35px;
+  padding: 25px 15px;
+}
+
+section.hero article.top-charts {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+section.hero article.top-charts .for-hero {
+  position: relative;
+}
+section.hero article.top-charts .for-hero img {
+  z-index: 0;
+}
+section.hero article.top-charts .for-hero .content {
+  position: absolute;
+  z-index: 10;
+  bottom: 50%;
+  transform: translateY(50%);
+  left: 40px;
+}
+section.hero article.top-charts .for-hero .content h2 {
+  font-size: 35px;
+  font-weight: 700;
+  color: #EFEEE0;
+  margin-bottom: 6px;
+}
+section.hero article.top-charts .for-hero .content p {
+  font-size: 16px;
+  line-height: 120%;
+  color: #EFEEE0;
+  max-width: 276px;
+}
+section.hero article.top-charts .statistics {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+section.hero article.top-charts .statistics h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #EFEEE0;
+}
+section.hero article.top-charts .statistics .stat-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  background-color: #1A1E1F;
+  padding: 16px 42px 16px 16px;
+  border-radius: 20px;
+}
+section.hero article.top-charts .statistics .stat-row .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+section.hero article.top-charts .statistics .stat-row .content h5 {
+  font-size: 16px;
+  line-height: 120%;
+  color: #EFEEE0;
+}
+section.hero article.top-charts .statistics .stat-row .content span {
+  font-size: 12px;
+  color: rgba(239, 238, 224, 0.3803921569);
+}
+section.hero article.top-charts .statistics .stat-row .content time {
+  color: #EFEEE0;
+  font-size: 12px;
+}
+section.hero article.releases {
+  margin-top: 42px;
+}
+section.hero article.releases h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #EFEEE0;
+  margin-bottom: 24px;
+}
+section.hero article.releases .wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  max-width: 1085px;
+  width: 100%;
+  overflow-x: auto;
+}
+section.hero article.releases .wrapper::-webkit-scrollbar {
+  display: none;
+}
+section.hero article.releases .wrapper .card {
+  max-width: fit-content;
+  background-color: #1A1E1F;
+  border-radius: 24px;
+  padding: 20px;
+}
+section.hero article.releases .wrapper .card h5 {
+  font-size: 16px;
+  line-height: 120%;
+  color: #EFEEE0;
+  margin-top: 10px;
+}
+section.hero footer.hero-footer .music-player {
+  max-width: 1085px;
+  width: 100%;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 30px;
+  background: #1A1E1F;
+  border-radius: 8px;
+  gap: 30px;
+}
+section.hero footer.hero-footer .music-player .song-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+section.hero footer.hero-footer .music-player .song-info img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+section.hero footer.hero-footer .music-player .song-info .song-about h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #EFEEE0;
+}
+section.hero footer.hero-footer .music-player .song-info .song-about h5 {
+  font-size: 16px;
+  line-height: 120%;
+  color: #EFEEE0;
+}
+section.hero footer.hero-footer .music-player .audio-player {
+  flex: 1;
+  max-width: 600px;
+}
+section.hero footer.hero-footer .music-player .audio-player audio {
+  width: 100%;
+  height: 40px;
+  height: 40px;
+  color-scheme: dark;
+  border-radius: 10px;
+}
+
+/*# sourceMappingURL=main.css.map */

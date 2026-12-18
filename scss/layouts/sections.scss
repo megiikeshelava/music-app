@@ -52,11 +52,25 @@ section.hero{
         @include flex-centerJ;
         gap: $gap-primary;
 
+        @media (max-width: 992px) {
+            flex-direction: column;
+            gap: 20px;
+        }
+
         .for-hero{
             position: relative;
 
             img{
                 z-index: 0;
+                width: 100%;
+                height: auto;
+                display: block;
+                object-fit: cover;
+                border-radius: 24px;
+
+                @media (max-width: 576px) {
+                    min-height: 220px;
+                }
             }
             .content{
                 position: absolute;
@@ -64,13 +78,32 @@ section.hero{
                 bottom: 50%;
                 transform: translateY(50%);
                 left: $font-42;
+
+                @media (max-width: 768px) {
+                    left: $font-24;
+                    right: $font-24;
+                }
+
+                @media (max-width: 576px) {
+                    left: $font-16;
+                    right: $font-16;
+                }
+
                 h1{
                     @include heading(h1);
                     margin-bottom: $font-12;
                     max-width: 60%;
+
+                    @media (max-width: 768px) {
+                        max-width: 100%;
+                    }
                 }
                 p{
                     max-width: 276px;
+
+                    @media (max-width: 576px) {
+                        max-width: 100%;
+                    }
                 }
             }
         }
@@ -86,10 +119,19 @@ section.hero{
                 padding:$font-16 $font-42 $font-16 $font-16;
                 border-radius: $font-20;
 
+                @media (max-width: 992px) {
+                    justify-content: flex-start;
+                }
+
+                @media (max-width: 576px) {
+                    padding: $font-12 $font-16;
+                }
+
                 img{
                     width: 63px;
                     height: 63px;
                     border-radius: $font-12;
+                    object-fit: cover;
                 }
             }
         }
@@ -97,8 +139,17 @@ section.hero{
 
     article.releases{
         margin-top: $font-42;
+
+        @media (max-width: 576px) {
+            margin-top: $font-24;
+        }
+
         h4{
             margin-bottom: $font-24;
+
+            @media (max-width: 576px) {
+                margin-bottom: $font-16;
+            }
         }
         .wrapper{
             @include flex-center;
@@ -107,19 +158,37 @@ section.hero{
             width: 100%;
             overflow-x: auto;
 
+            @media (max-width: 1100px) {
+                justify-content: flex-start;
+                gap: $font-16;
+            }
+
             &::-webkit-scrollbar {
                 display: none;
             }
 
             .card{
                 max-width: fit-content;
+                flex-shrink: 0;
                 background-color: $secondary-bg;
                 border-radius: $font-24;
                 padding: $font-20;
+
+                @media (max-width: 576px) {
+                    padding: $font-12;
+                    border-radius: $font-16;
+                }
+
                 img{
                     width: 154px;
                     height: 154px;
                     border-radius: $font-12;
+                    object-fit: cover;
+
+                    @media (max-width: 576px) {
+                        width: 120px;
+                        height: 120px;
+                    }
                 }
                 h5{
                     margin-top: $font-12;
@@ -133,6 +202,11 @@ section.hero{
         .audio-player{
             flex: 1;
             max-width: 600px;
+
+            @media (max-width: 768px) {
+                max-width: 100%;
+                width: 100%;
+            }
         }
     }
 }
@@ -140,13 +214,36 @@ section.hero{
 section.top-listened{
     margin-top: 100px;
 
+    @media (max-width: 992px) {
+        margin-top: 60px;
+    }
+
+    @media (max-width: 576px) {
+        margin-top: 40px;
+    }
+
     article.top-tracks{
         display: flex;
         gap: $gap-primary;
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
         img{
             width: 286px;
             height: 286px;
             border-radius: $font-29;
+            object-fit: cover;
+
+            @media (max-width: 768px) {
+                width: 100%;
+                max-width: 286px;
+                height: auto;
+                aspect-ratio: 1 / 1;
+            }
         }
 
         .content{
@@ -154,11 +251,20 @@ section.top-listened{
             width: 100%;
             align-self: flex-end;
 
+            @media (max-width: 768px) {
+                align-self: stretch;
+            }
+
             p{
                 margin-block: $font-29;
+
+                @media (max-width: 576px) {
+                    margin-block: $font-16;
+                }
             }
             .wrapper{
                 @include flex-centerA;
+                flex-wrap: wrap;
                 gap: $gap-stat;
 
                 a.btn{
@@ -192,14 +298,27 @@ section.top-listened{
                 width: 40px;
                 height: 40px;
                 border-radius: $font-12;
+                object-fit: cover;
             }
             h4{
                 text-transform: capitalize;
                 width: 240px;
+
+                @media (max-width: 768px) {
+                    width: auto;
+                    flex: 1;
+                    min-width: 120px;
+                }
             }
             .audio-player{
                 flex: 1;
                 max-width: 450px;
+
+                @media (max-width: 768px) {
+                    max-width: 100%;
+                    width: 100%;
+                    flex-basis: 100%;
+                }
             }
         }
     }
@@ -210,9 +329,23 @@ section.playlists-hero{
     article.album-wrapper{
         @include flex-center;
         gap: $font-52;
+
+        @media (max-width: 992px) {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 24px;
+        }
         
         &:not(:first-of-type) {
         margin-top: 100px;
+
+            @media (max-width: 992px) {
+                margin-top: 60px;
+            }
+
+            @media (max-width: 576px) {
+                margin-top: 40px;
+            }
         }
 
         .preview{
@@ -224,17 +357,32 @@ section.playlists-hero{
                 height: 250px;
                 border-radius: $font-20;
                 margin-top: $font-12;
+                object-fit: cover;
+
+                @media (max-width: 768px) {
+                    width: 100%;
+                    max-width: 250px;
+                    height: auto;
+                    aspect-ratio: 1 / 1;
+                }
             }
     
         }
     
         .album-tracks{
-            width: 750px;
+            flex: 1;
+            width: 100%;
+            max-width: 750px;
             @include flexC-centerA;
             gap: $gap-stat;
             max-height: 380px;
             overflow-y: auto;
             align-self: flex-end;
+
+            @media (max-width: 992px) {
+                align-self: stretch;
+                max-width: 100%;
+            }
     
             .track-card{
                 @include track-card;    
@@ -244,14 +392,27 @@ section.playlists-hero{
                 width: 40px;
                 height: 40px;
                 border-radius: $font-12;
+                object-fit: cover;
                 }
                 h4{
                 text-transform: capitalize;
                 width: 150px;
+
+                @media (max-width: 768px) {
+                    width: auto;
+                    flex: 1;
+                    min-width: 100px;
+                }
                 }
                 .audio-player{
                 flex: 1;
                 max-width: 380px;
+
+                @media (max-width: 768px) {
+                    max-width: 100%;
+                    width: 100%;
+                    flex-basis: 100%;
+                }
                 }
         }
     }
@@ -261,37 +422,82 @@ section.for-gallery {
 
     h2{
         margin-bottom: $font-42;
+
+        @media (max-width: 576px) {
+            margin-bottom: $font-24;
+        }
     }
     
     article.discover{
         margin-bottom: 100px;
         @include flex-centerA;
         justify-content: space-between;
+        gap: $gap-primary;
+
+        @media (max-width: 992px) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 576px) {
+            margin-bottom: 40px;
+        }
 
         .card-wrapper {
-            width: 566px;
+            width: 100%;
+            max-width: 566px;
             gap: $gap-stat;
             display: grid;
             grid-template-columns: 1fr 1fr;
             grid-template-rows: 1fr  1fr;
+
+            @media (max-width: 576px) {
+                gap: 10px;
+            }
     
             img {
-                width: 250px;
-                height: 250px;
+                width: 100%;
+                max-width: 250px;
+                height: auto;
+                aspect-ratio: 1 / 1;
+                object-fit: cover;
                 border-radius: $font-12;
                 
             }
         }
 
         .content{
+            flex: 1;
+            min-width: 0;
             align-self: flex-end;
             @include flexC-centerJ;
             gap: $gap-primary;
             // justify-content: space-between;
             max-height: 514px;
 
+            iframe{
+                width: 100%;
+                max-width: 500px;
+                height: auto;
+                aspect-ratio: 5 / 3;
+                border-radius: $font-12;
+            }
+
+            @media (max-width: 992px) {
+                width: 100%;
+                align-self: stretch;
+                max-height: none;
+                gap: $font-16;
+            }
+
             p{
                 max-width: 300px;
+
+                @media (max-width: 992px) {
+                    max-width: 100%;
+                }
             }
 
         }

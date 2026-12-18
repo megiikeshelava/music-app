@@ -9,6 +9,14 @@ header.for-search{
         @include flex-centerA;
         padding: $font-29;
 
+        @media (max-width: 768px) {
+            padding: $font-16;
+        }
+
+        @media (max-width: 576px) {
+            padding: $font-12;
+        }
+
         input{
             background-color: transparent;
             border: 0;

@@ -1,0 +1,256 @@
+@use '../abstracts/variables.scss' as *;
+@use '../abstracts/mixins.scss' as *;
+
+
+section {
+    h2{
+        @include heading(h2);
+    }
+
+    h3{
+        @include heading(h3);
+    }
+
+    h4 {
+        @include paragraph;
+    }
+
+    time {
+        @include time;
+    }
+    audio {
+    @include audio;
+    }
+
+    .music-player {
+        @include music-player;
+
+        .song-info {
+            @include flex-centerA;
+            gap: $gap-stat;
+
+            img {
+                width: 55px;
+                height: 55px;
+                object-fit: cover;
+                border-radius: $font-12;
+            }
+
+        }
+
+    }
+}
+
+
+
+section.hero{
+    article.top-charts{
+        @include flex-centerJ;
+        gap: $gap-primary;
+
+        .for-hero{
+            position: relative;
+
+            img{
+                z-index: 0;
+            }
+            .content{
+                position: absolute;
+                z-index: 10;
+                bottom: 50%;
+                transform: translateY(50%);
+                left: $font-42;
+                h1{
+                    @include heading(h1);
+                    margin-bottom: $font-12;
+                    max-width: 60%;
+                }
+                p{
+                    @include paragraph;
+                    max-width: 276px;
+                }
+            }
+        }
+
+        .statistics{
+            @include flexC-centerJ;
+            gap: $gap-stat;
+
+            .stat-row{
+                @include flex-center;
+                gap: $gap-stat;
+                background-color: $secondary-bg;
+                padding:$font-16 $font-42 $font-16 $font-16;
+                border-radius: $font-20;
+
+                img{
+                    width: 63px;
+                    height: 63px;
+                    border-radius: $font-12;
+                }
+            }
+        }
+    }
+
+    article.releases{
+        margin-top: $font-42;
+        h4{
+            margin-bottom: $font-24;
+        }
+        .wrapper{
+            @include flex-center;
+            gap: $gap-primary;
+            max-width: 1085px;
+            width: 100%;
+            overflow-x: auto;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            .card{
+                max-width: fit-content;
+                background-color: $secondary-bg;
+                border-radius: $font-24;
+                padding: $font-20;
+                img{
+                    width: 154px;
+                    height: 154px;
+                    border-radius: $font-12;
+                }
+                h5{
+                    margin-top: $font-12;
+                }
+            }
+        }
+    }
+
+    footer.hero-footer{
+        margin-top: $font-29;
+        .audio-player{
+            flex: 1;
+            max-width: 600px;
+        }
+    }
+}
+
+section.top-listened{
+    margin-top: 100px;
+
+    article.top-tracks{
+        display: flex;
+        gap: $gap-primary;
+        img{
+            width: 286px;
+            height: 286px;
+            border-radius: $font-29;
+        }
+
+        .content{
+            max-width: 527px;
+            width: 100%;
+            align-self: flex-end;
+
+            p{
+                @include paragraph;
+                margin-block: $font-29;
+            }
+            .wrapper{
+                @include flex-centerA;
+                gap: $gap-stat;
+
+                a.btn{
+                    @include paragraph;
+                    @include btn;
+    
+                    svg{
+                        transform: translateY(20%);
+                        margin-right: 5px;
+                    }
+                }
+            }
+
+        }
+    }
+
+    article.tracks{
+        margin-top: $font-52;
+        @include flexC-centerA;
+        gap: $gap-stat;
+        max-height: 400px;
+        overflow-y: auto;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+        .track-card{
+            @include track-card;
+            img{
+                width: 40px;
+                height: 40px;
+                border-radius: $font-12;
+            }
+            h4{
+                text-transform: capitalize;
+                width: 240px;
+            }
+            .audio-player{
+                flex: 1;
+                max-width: 450px;
+            }
+        }
+    }
+}
+
+
+section.playlists-hero{
+    article.album-wrapper{
+        @include flex-center;
+        gap: $font-52;
+        
+        &:not(:first-of-type) {
+        margin-top: 100px;
+        }
+
+        .preview{
+            h2{
+                margin-bottom: $font-20;
+            }
+            img{
+                width: 250px;
+                height: 250px;
+                border-radius: $font-20;
+                margin-top: $font-12;
+            }
+    
+        }
+    
+        .album-tracks{
+            width: 750px;
+            @include flexC-centerA;
+            gap: $gap-stat;
+            max-height: 380px;
+            overflow-y: auto;
+            align-self: flex-end;
+    
+            .track-card{
+                @include track-card;    
+            }
+    
+            img{
+                width: 40px;
+                height: 40px;
+                border-radius: $font-12;
+                }
+                h4{
+                text-transform: capitalize;
+                width: 150px;
+                }
+                .audio-player{
+                flex: 1;
+                max-width: 380px;
+                }
+        }
+    }
+}

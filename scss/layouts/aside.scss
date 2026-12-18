@@ -1,0 +1,20 @@
+@use '../abstracts/variables.scss' as *;
+@use '../abstracts/mixins.scss' as *;
+
+
+aside{
+    @include flexC-centerJ;
+    align-self: start;
+    gap: $gap-primary;
+    max-width: 50px;
+
+    nav{
+        ul{
+            @include flexC-centerA;
+            background-color: $secondary-bg;
+            gap: $gap-primary;
+            border-radius: $font-35;
+            padding: $font-25 $font-15;
+        }
+    }
+}

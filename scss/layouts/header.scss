@@ -1,0 +1,23 @@
+@use '../abstracts/variables.scss' as *;
+@use '../abstracts/mixins.scss' as *;
+
+header.for-search{
+    @include flex-centerA;
+
+    form.search{
+        width: 100%;
+        @include flex-centerA;
+        padding: $font-29;
+
+        input{
+            background-color: transparent;
+            border: 0;
+            width: 90%;
+        }
+
+        button.for-input-search{
+            background-color: transparent;
+            border: 0;
+        }
+    }
+}

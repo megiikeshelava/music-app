@@ -2,6 +2,16 @@
 @use '../abstracts/mixins.scss' as *;
 
 
+@mixin desktop-photo-hover($scale: 1.05) {
+    @media (min-width: 993px) and (hover: hover) {
+        transition: transform 0.25s ease;
+
+        &:hover {
+            transform: scale($scale);
+        }
+    }
+}
+
 section {
     h2{
         @include heading(h2);
@@ -38,6 +48,7 @@ section {
                 height: 55px;
                 object-fit: cover;
                 border-radius: $font-12;
+                @include desktop-photo-hover;
             }
 
         }
@@ -67,6 +78,7 @@ section.hero{
                 display: block;
                 object-fit: cover;
                 border-radius: 24px;
+                @include desktop-photo-hover(1.02);
 
                 @media (max-width: 576px) {
                     min-height: 220px;
@@ -132,6 +144,7 @@ section.hero{
                     height: 63px;
                     border-radius: $font-12;
                     object-fit: cover;
+                    @include desktop-photo-hover;
                 }
             }
         }
@@ -184,6 +197,7 @@ section.hero{
                     height: 154px;
                     border-radius: $font-12;
                     object-fit: cover;
+                    @include desktop-photo-hover;
 
                     @media (max-width: 576px) {
                         width: 120px;
@@ -237,6 +251,7 @@ section.top-listened{
             height: 286px;
             border-radius: $font-29;
             object-fit: cover;
+            @include desktop-photo-hover;
 
             @media (max-width: 768px) {
                 width: 100%;
@@ -299,6 +314,7 @@ section.top-listened{
                 height: 40px;
                 border-radius: $font-12;
                 object-fit: cover;
+                @include desktop-photo-hover;
             }
             h4{
                 text-transform: capitalize;
@@ -358,6 +374,7 @@ section.playlists-hero{
                 border-radius: $font-20;
                 margin-top: $font-12;
                 object-fit: cover;
+                @include desktop-photo-hover;
 
                 @media (max-width: 768px) {
                     width: 100%;
@@ -393,6 +410,7 @@ section.playlists-hero{
                 height: 40px;
                 border-radius: $font-12;
                 object-fit: cover;
+                @include desktop-photo-hover;
                 }
                 h4{
                 text-transform: capitalize;
@@ -464,6 +482,7 @@ section.for-gallery {
                 aspect-ratio: 1 / 1;
                 object-fit: cover;
                 border-radius: $font-12;
+                @include desktop-photo-hover;
                 
             }
         }

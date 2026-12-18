@@ -174,6 +174,14 @@ section .music-player .song-info img {
   object-fit: cover;
   border-radius: 12px;
 }
+@media (min-width: 993px) and (hover: hover) {
+  section .music-player .song-info img {
+    transition: transform 0.25s ease;
+  }
+  section .music-player .song-info img:hover {
+    transform: scale(1.05);
+  }
+}
 
 section.hero article.top-charts {
   display: flex;
@@ -196,6 +204,14 @@ section.hero article.top-charts .for-hero img {
   display: block;
   object-fit: cover;
   border-radius: 24px;
+}
+@media (min-width: 993px) and (hover: hover) {
+  section.hero article.top-charts .for-hero img {
+    transition: transform 0.25s ease;
+  }
+  section.hero article.top-charts .for-hero img:hover {
+    transform: scale(1.02);
+  }
 }
 @media (max-width: 576px) {
   section.hero article.top-charts .for-hero img {
@@ -285,6 +301,14 @@ section.hero article.top-charts .statistics .stat-row img {
   border-radius: 12px;
   object-fit: cover;
 }
+@media (min-width: 993px) and (hover: hover) {
+  section.hero article.top-charts .statistics .stat-row img {
+    transition: transform 0.25s ease;
+  }
+  section.hero article.top-charts .statistics .stat-row img:hover {
+    transform: scale(1.05);
+  }
+}
 section.hero article.releases {
   margin-top: 42px;
 }
@@ -338,6 +362,14 @@ section.hero article.releases .wrapper .card img {
   border-radius: 12px;
   object-fit: cover;
 }
+@media (min-width: 993px) and (hover: hover) {
+  section.hero article.releases .wrapper .card img {
+    transition: transform 0.25s ease;
+  }
+  section.hero article.releases .wrapper .card img:hover {
+    transform: scale(1.05);
+  }
+}
 @media (max-width: 576px) {
   section.hero article.releases .wrapper .card img {
     width: 120px;
@@ -390,6 +422,14 @@ section.top-listened article.top-tracks img {
   height: 286px;
   border-radius: 29px;
   object-fit: cover;
+}
+@media (min-width: 993px) and (hover: hover) {
+  section.top-listened article.top-tracks img {
+    transition: transform 0.25s ease;
+  }
+  section.top-listened article.top-tracks img:hover {
+    transform: scale(1.05);
+  }
 }
 @media (max-width: 768px) {
   section.top-listened article.top-tracks img {
@@ -483,6 +523,14 @@ section.top-listened article.tracks .track-card img {
   border-radius: 12px;
   object-fit: cover;
 }
+@media (min-width: 993px) and (hover: hover) {
+  section.top-listened article.tracks .track-card img {
+    transition: transform 0.25s ease;
+  }
+  section.top-listened article.tracks .track-card img:hover {
+    transform: scale(1.05);
+  }
+}
 section.top-listened article.tracks .track-card h4 {
   text-transform: capitalize;
   width: 240px;
@@ -542,6 +590,14 @@ section.playlists-hero article.album-wrapper .preview img {
   margin-top: 12px;
   object-fit: cover;
 }
+@media (min-width: 993px) and (hover: hover) {
+  section.playlists-hero article.album-wrapper .preview img {
+    transition: transform 0.25s ease;
+  }
+  section.playlists-hero article.album-wrapper .preview img:hover {
+    transform: scale(1.05);
+  }
+}
 @media (max-width: 768px) {
   section.playlists-hero article.album-wrapper .preview img {
     width: 100%;
@@ -595,6 +651,14 @@ section.playlists-hero article.album-wrapper .album-tracks img {
   height: 40px;
   border-radius: 12px;
   object-fit: cover;
+}
+@media (min-width: 993px) and (hover: hover) {
+  section.playlists-hero article.album-wrapper .album-tracks img {
+    transition: transform 0.25s ease;
+  }
+  section.playlists-hero article.album-wrapper .album-tracks img:hover {
+    transform: scale(1.05);
+  }
 }
 section.playlists-hero article.album-wrapper .album-tracks h4 {
   text-transform: capitalize;
@@ -667,6 +731,14 @@ section.for-gallery article.discover .card-wrapper img {
   aspect-ratio: 1/1;
   object-fit: cover;
   border-radius: 12px;
+}
+@media (min-width: 993px) and (hover: hover) {
+  section.for-gallery article.discover .card-wrapper img {
+    transition: transform 0.25s ease;
+  }
+  section.for-gallery article.discover .card-wrapper img:hover {
+    transform: scale(1.05);
+  }
 }
 section.for-gallery article.discover .content {
   flex: 1;

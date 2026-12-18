@@ -37,12 +37,16 @@
 
 
 @mixin paragraph {
+  
+  font-family: 'Noto Sans Georgian', sans-serif;
   font-size: $font-16;
   line-height: 120%;
   color: $light;
 }
 
 @mixin heading($type) {
+
+  font-family: 'Noto Sans Georgian', sans-serif;
 
   @if $type == h1 {
     font-size: $font-42;

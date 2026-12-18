@@ -15,6 +15,10 @@ section {
         @include paragraph;
     }
 
+    p{
+        @include paragraph;
+    }
+
     time {
         @include time;
     }
@@ -66,7 +70,6 @@ section.hero{
                     max-width: 60%;
                 }
                 p{
-                    @include paragraph;
                     max-width: 276px;
                 }
             }
@@ -152,7 +155,6 @@ section.top-listened{
             align-self: flex-end;
 
             p{
-                @include paragraph;
                 margin-block: $font-29;
             }
             .wrapper{
@@ -252,5 +254,47 @@ section.playlists-hero{
                 max-width: 380px;
                 }
         }
+    }
+}
+
+section.for-gallery {
+
+    h2{
+        margin-bottom: $font-42;
+    }
+    
+    article.discover{
+        margin-bottom: 100px;
+        @include flex-centerA;
+        justify-content: space-between;
+
+        .card-wrapper {
+            width: 566px;
+            gap: $gap-stat;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr  1fr;
+    
+            img {
+                width: 250px;
+                height: 250px;
+                border-radius: $font-12;
+                
+            }
+        }
+
+        .content{
+            align-self: flex-end;
+            @include flexC-centerJ;
+            gap: $gap-primary;
+            // justify-content: space-between;
+            max-height: 514px;
+
+            p{
+                max-width: 300px;
+            }
+
+        }
+
     }
 }

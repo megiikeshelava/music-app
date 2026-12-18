@@ -37,16 +37,25 @@ aside nav ul {
 }
 
 section h2 {
+  font-family: "Noto Sans Georgian", sans-serif;
   font-size: 35px;
   font-weight: 700;
   color: #EFEEE0;
 }
 section h3 {
+  font-family: "Noto Sans Georgian", sans-serif;
   font-size: 24px;
   font-weight: 600;
   color: #EFEEE0;
 }
 section h4 {
+  font-family: "Noto Sans Georgian", sans-serif;
+  font-size: 16px;
+  line-height: 120%;
+  color: #EFEEE0;
+}
+section p {
+  font-family: "Noto Sans Georgian", sans-serif;
   font-size: 16px;
   line-height: 120%;
   color: #EFEEE0;
@@ -104,6 +113,7 @@ section.hero article.top-charts .for-hero .content {
   left: 42px;
 }
 section.hero article.top-charts .for-hero .content h1 {
+  font-family: "Noto Sans Georgian", sans-serif;
   font-size: 42px;
   font-weight: 700;
   color: #EFEEE0;
@@ -111,9 +121,6 @@ section.hero article.top-charts .for-hero .content h1 {
   max-width: 60%;
 }
 section.hero article.top-charts .for-hero .content p {
-  font-size: 16px;
-  line-height: 120%;
-  color: #EFEEE0;
   max-width: 276px;
 }
 section.hero article.top-charts .statistics {
@@ -194,9 +201,6 @@ section.top-listened article.top-tracks .content {
   align-self: flex-end;
 }
 section.top-listened article.top-tracks .content p {
-  font-size: 16px;
-  line-height: 120%;
-  color: #EFEEE0;
   margin-block: 29px;
 }
 section.top-listened article.top-tracks .content .wrapper {
@@ -205,6 +209,7 @@ section.top-listened article.top-tracks .content .wrapper {
   gap: 14px;
 }
 section.top-listened article.top-tracks .content .wrapper a.btn {
+  font-family: "Noto Sans Georgian", sans-serif;
   font-size: 16px;
   line-height: 120%;
   color: #EFEEE0;
@@ -300,6 +305,39 @@ section.playlists-hero article.album-wrapper .album-tracks h4 {
 section.playlists-hero article.album-wrapper .album-tracks .audio-player {
   flex: 1;
   max-width: 380px;
+}
+
+section.for-gallery h2 {
+  margin-bottom: 42px;
+}
+section.for-gallery article.discover {
+  margin-bottom: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section.for-gallery article.discover .card-wrapper {
+  width: 566px;
+  gap: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+section.for-gallery article.discover .card-wrapper img {
+  width: 250px;
+  height: 250px;
+  border-radius: 12px;
+}
+section.for-gallery article.discover .content {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  max-height: 514px;
+}
+section.for-gallery article.discover .content p {
+  max-width: 300px;
 }
 
 body {
